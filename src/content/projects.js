@@ -9,6 +9,7 @@ const instagramPostsImage = new URL('../assets/images/projects/graphic-design/in
 const deepSeaImage = new URL('../assets/images/projects/illustrations/deep-sea/deep-sea-thumbnail.jpg', import.meta.url).href
 const jungleImage = new URL('../assets/images/projects/illustrations/jungle/jungle-illustration-thumbnail.jpg', import.meta.url).href
 const gameIconsImage = new URL('../assets/images/projects/illustrations/game-icons/iconos-760x500.jpg', import.meta.url).href
+const otherIllustrationsImage = new URL('../assets/images/projects/illustrations/other-illustrations/illustrations-thumbnail-04.webp', import.meta.url).href
 const snapchatFramesImage = new URL('../assets/images/projects/illustrations/snapchat-frames/snapchat-frames-thumbnail.jpg', import.meta.url).href
 const reindeerImage = new URL('../assets/images/projects/illustrations/reindeer/reindeer-760x500.jpg', import.meta.url).href
 const muchokidsNationalitiesImage = new URL('../assets/images/projects/illustrations/muchokids-nationalities/muchokids-nationalities-760x500.jpg', import.meta.url).href
@@ -51,6 +52,7 @@ export const projects = [
   { id: 'muchomix-biomas', categoryIds: ['illustration'], previewImage: muchomixBiomesImage },
   { id: 'muchomix-game', categoryIds: ['illustration'], previewImage: muchomixGameImage },
   { id: 'angels-sighs', categoryIds: ['illustration'], previewImage: angelsSighsImage },
+  { id: 'otras-ilustraciones', categoryIds: ['illustration'], previewImage: otherIllustrationsImage },
   { id: 'naval-infographics', categoryIds: ['animations'], previewImage: navalInfographicsImage },
 ]
 
