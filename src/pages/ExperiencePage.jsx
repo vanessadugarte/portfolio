@@ -1,6 +1,19 @@
 import { useOutletContext } from 'react-router-dom'
 import { usePageMetadata } from '../hooks/usePageMetadata.js'
+import mandarinChineseCertificate from '../assets/images/certificates/chino-mandarin-certificado40horas.jpeg'
+import webDevelopmentCertificate from '../assets/images/certificates/desarrolloweb-coderhouse.jpeg'
+import italianB2Certificate from '../assets/images/certificates/italiano-b2-cepac-limpio.png'
+import javascriptCertificate from '../assets/images/certificates/javascript-coderhouse.jpeg'
+import reactCertificate from '../assets/images/certificates/react-coderhouse.jpeg'
 import './ExperiencePage.scss'
+
+const certificateFiles = {
+  'web-development': webDevelopmentCertificate,
+  javascript: javascriptCertificate,
+  react: reactCertificate,
+  'mandarin-chinese': mandarinChineseCertificate,
+  'italian-b2': italianB2Certificate,
+}
 
 function ExperiencePage() {
   const { text } = useOutletContext()
@@ -37,6 +50,24 @@ function ExperiencePage() {
         <p className="experience-education-degree">{experience.education.degree}</p>
         <p className="experience-education-school">{experience.education.school}</p>
         <p className="experience-education-meta">{experience.education.meta}</p>
+      </section>
+
+      <section className="experience-block certificates" aria-labelledby="certificates-title">
+        <h2 id="certificates-title">{experience.certificatesLabel}</h2>
+        <ul className="certificates-list">
+          {experience.certificates.map((certificate) => (
+            <li key={certificate.id}>
+              <a
+                href={certificateFiles[certificate.id]}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`${certificate.title}, ${certificate.provider}. ${experience.certificateOpensInNewTab}`}
+              >
+                {certificate.title} ({certificate.provider})
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="experience-block experience-details" aria-labelledby="skills-title">

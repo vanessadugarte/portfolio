@@ -203,19 +203,19 @@ export const projectDetails = {
     heroImage: donutsAsset('final-donuts3d.jpg'),
     palette: ['#F5C6D8', '#E96486', '#F4B35E', '#B6E2C4', '#8E5A3C', '#E8D6C2'],
     processImages: [
-      donutsAsset('sketch-1-donuts.jpg'),
+      donutsAsset('donutsdetail--08.webp'),
       donutsAsset('sketch-2-donuts.jpg'),
       donutsAsset('sketch-3-donuts.jpg'),
       donutsAsset('sketch-4-donuts.jpg'),
     ],
     processWideImages: [
+      donutsAsset('donutsdetail--09.webp'),
       donutsAsset('modelado-1.jpg'),
-      donutsAsset('modelado-2.jpg'),
     ],
     detailImages: [
       donutsAsset('detail-donut-1.jpg'),
       donutsAsset('detail-donut-2.jpg'),
-      donutsAsset('detail-donut-3.jpg'),
+      donutsAsset('donutsdetail--07.webp'),
       donutsAsset('detail-donut-4.jpg'),
     ],
   },

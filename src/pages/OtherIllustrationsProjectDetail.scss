@@ -1,14 +1,12 @@
 @use '../styles/abstracts' as tokens;
 
 .other-illustrations-heading {
-  max-width: 44rem;
-  margin: clamp(3rem, 7vw, 6rem) auto 2.5rem;
-  text-align: center;
+  margin: clamp(3rem, 7vw, 6rem) 0 2.5rem;
 }
 
 .other-illustrations-heading h1 {
   margin: 0;
-  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  font-size: clamp(2.25rem, 9vw, 3.25rem);
   line-height: 1;
 }
 
@@ -104,11 +102,5 @@
 
   .other-illustrations-grid button {
     height: 100%;
-  }
-}
-
-@media (min-width: tokens.$breakpoint-desktop) {
-  .other-illustrations-heading h1 {
-    font-size: tokens.$font-size-project-detail-title-desktop;
   }
 }
