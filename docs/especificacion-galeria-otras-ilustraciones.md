@@ -6,7 +6,7 @@ Publicar tres ilustraciones digitales independientes como un proyecto de la cate
 
 ## Alcance
 
-La ficha usa la miniatura existente y muestra las tres obras completas en una galería adaptable. El contenido y los controles están disponibles en español e inglés. La tarjeta ocupa el último lugar de la categoría Ilustración.
+La ficha usa la miniatura existente y muestra las tres obras completas en una galería adaptable. El contenido y los controles están disponibles en español e inglés. La tarjeta ocupa el último lugar de la categoría Ilustración. Su título adopta la alineación izquierda y la escala tipográfica compartida por las fichas de proyecto.
 
 ## Flujo de usuario
 
@@ -20,6 +20,7 @@ Desde la categoría Ilustración, la persona abre «Otras ilustraciones», exami
 - Cada obra se amplía mediante un botón accesible por teclado y puntero.
 - La vista ampliada ofrece cierre y mantiene el foco dentro mientras está abierta.
 - Título, descripción, nombres de controles y alternativas de imagen se localizan en español e inglés.
+- El título queda alineado a la izquierda y usa la misma escala que las demás fichas: adaptable en pantallas pequeñas y el token compartido de 5rem en escritorio.
 - La ficha no presenta proceso, paleta ni datos técnicos inventados.
 - `npm run build`, `npm run lint` y `npm run test:content` terminan correctamente.
 

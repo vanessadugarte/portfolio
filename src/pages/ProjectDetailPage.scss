@@ -441,6 +441,10 @@
   border-radius: 16px;
 }
 
+.project-detail--donas-3d .project-detail-hero > .project-detail-final-artwork > img {
+  border-radius: 16px;
+}
+
 .project-detail--reindeer .project-detail-hero > .project-detail-final-artwork > img {
   border-radius: 16px;
 }
@@ -1158,10 +1162,20 @@
   gap: 0.85rem;
   margin: 0;
   font-family: tokens.$font-heading;
-  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-size: tokens.$font-size-project-section-number;
   font-weight: 400;
-  letter-spacing: -0.04em;
-  line-height: 1;
+  letter-spacing: tokens.$letter-spacing-project-section-number;
+  line-height: tokens.$line-height-project-section-number;
+}
+
+.project-detail-section-number {
+  flex: 0 0 auto;
+  font-family: tokens.$font-heading;
+  font-size: tokens.$font-size-project-section-number;
+  font-variant-numeric: normal;
+  font-weight: 400;
+  letter-spacing: tokens.$letter-spacing-project-section-number;
+  line-height: tokens.$line-height-project-section-number;
 }
 
 .project-detail-section-intro p {
@@ -2230,7 +2244,11 @@
   }
 
   .project-detail-section-intro h2 {
-    font-size: 1.75rem;
+    font-size: tokens.$font-size-project-section-number-desktop;
+  }
+
+  .project-detail-section-number {
+    font-size: tokens.$font-size-project-section-number-desktop;
   }
 
   .project-detail-references {
@@ -2390,4 +2408,11 @@
   .project-detail-placeholder h1.project-detail-title {
     font-size: tokens.$font-size-project-detail-title-desktop;
   }
+}
+
+figcaption.project-detail-media-caption {
+  font-family: tokens.$font-body;
+  font-size: tokens.$font-size-project-media-caption;
+  font-weight: 400;
+  line-height: 1.5;
 }

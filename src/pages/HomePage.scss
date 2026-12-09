@@ -251,14 +251,14 @@
   position: relative;
   display: grid;
   gap: 3.5rem;
-  padding-left: 3.75rem;
+  padding-left: tokens.$experience-timeline-gutter;
 }
 
 .recent-jobs::before {
   position: absolute;
   top: 1.25rem;
   bottom: 1.25rem;
-  left: 1.25rem;
+  left: calc(tokens.$experience-timeline-marker-size / 2);
   width: 0.1875rem;
   background: tokens.$color-text;
   content: '';
@@ -271,8 +271,8 @@
 .recent-job::before {
   position: absolute;
   top: 0;
-  left: -3.75rem;
-  width: 2.5rem;
+  left: calc(tokens.$experience-timeline-gutter * -1);
+  width: tokens.$experience-timeline-marker-size;
   aspect-ratio: 1;
   border: 0.1875rem solid tokens.$color-text;
   border-radius: 50%;
@@ -323,6 +323,7 @@
   display: block;
   aspect-ratio: 152.49 / 167.43;
   transform-origin: center;
+  transition: transform tokens.$transition-shape;
 }
 
 .experience-figure .shape-visual {
@@ -535,6 +536,18 @@
     left: 52%;
     width: min(12vw, 11.5rem);
   }
+
+  .experience-figure {
+    pointer-events: auto;
+  }
+
+  .experience-figure-large:hover {
+    transform: rotate(calc(-8deg + tokens.$experience-figure-hover-rotation));
+  }
+
+  .experience-figure-small:hover {
+    transform: rotate(calc(12deg - tokens.$experience-figure-hover-rotation));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -543,6 +556,10 @@
   }
 
   .experience-link {
+    transition: none;
+  }
+
+  .experience-figure {
     transition: none;
   }
 

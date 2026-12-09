@@ -71,19 +71,19 @@ export const translations = {
             imageAlt: {
               hero: 'Render final de una composición de donas 3D con coberturas de colores.',
               process: [
-                'Primera prueba de modelado de una dona 3D.',
+                'Prueba de materiales e iluminación de chispas sobre una superficie rosada en Blender.',
                 'Estudio de forma y cobertura de una dona 3D.',
                 'Prueba de materiales y texturas sobre una dona 3D.',
                 'Prueba de iluminación y composición para el render final.',
               ],
               processWide: [
-                'Vista de modelado de las donas 3D sin materiales.',
-                'Vista de modelado de las donas 3D con las coberturas aplicadas.',
+                'Malla de una dona con glaseado y chispas en Blender.',
+                'Prueba de modelado de una dona 3D con chispas distribuidas mediante nodos en Blender.',
               ],
               details: [
-                'Detalle de una dona con cobertura rosada y chispas.',
+                'Detalle de una dona con glaseado verde menta y chispas de colores.',
                 'Detalle de la textura y el glaseado de una dona 3D.',
-                'Detalle de una dona con cobertura de color.',
+                'Acercamiento a las chispas de colores modeladas sobre una superficie rosada en Blender.',
                 'Detalle de la iluminación y las texturas de la composición.',
               ],
             },
@@ -248,7 +248,6 @@ export const translations = {
               },
               closingTitle: 'Dulzura sin límites',
               closingDescription: 'Una experiencia visual creada para celebrar la variedad, el color y esos pequeños momentos que saben mejor con una dona.',
-              projectMeta: 'Proyecto académico · 2023 · HTML, Sass/CSS y Bootstrap',
             },
           },
         },
@@ -922,6 +921,8 @@ export const translations = {
       intro: 'Diseñadora UX/UI y frontend con experiencia en productos digitales, design systems y equipos multidisciplinarios.',
       employmentLabel: 'Trayectoria',
       educationLabel: 'Educación',
+      certificatesLabel: 'Cursos y certificaciones',
+      certificateOpensInNewTab: 'Abre el certificado en una pestaña nueva.',
       skillsLabel: 'Habilidades técnicas',
       jobs: [
         {
@@ -991,6 +992,13 @@ export const translations = {
         school: 'Universidad Rafael Belloso Chacín',
         meta: 'Maracaibo, Zulia, Venezuela | Septiembre 2011 - Mayo 2016',
       },
+      certificates: [
+        { id: 'web-development', title: 'Desarrollo Web', provider: 'Coderhouse' },
+        { id: 'javascript', title: 'JavaScript', provider: 'Coderhouse' },
+        { id: 'react', title: 'React', provider: 'Coderhouse' },
+        { id: 'mandarin-chinese', title: 'Chino mandarín, 40 horas', provider: 'Preply' },
+        { id: 'italian-b2', title: 'Italiano nivel B2', provider: 'Corporación Educacional Pedro Aguirre Cerda' },
+      ],
       skills: [
         { title: 'Diseño UX/UI', items: 'Figma, Auto Layout, Design Systems, Wireframes, prototipos interactivos, Responsive Design, diseño de interfaces.' },
         { title: 'Desarrollo frontend', items: 'HTML, CSS, SCSS, JavaScript, React, Vue.js, Material UI (MUI), Ant Design, Git.' },
@@ -1069,19 +1077,19 @@ export const translations = {
             imageAlt: {
               hero: 'Final render of a 3D donut composition with colorful toppings.',
               process: [
-                'First 3D donut modeling test.',
+                'Material and lighting study of sprinkles on a pink surface in Blender.',
                 'Shape and topping study for a 3D donut.',
                 'Material and texture test on a 3D donut.',
                 'Lighting and composition test for the final render.',
               ],
               processWide: [
-                '3D donut modeling view without materials.',
-                '3D donut modeling view with the toppings applied.',
+                'Wireframe of an iced donut with sprinkles in Blender.',
+                '3D donut modeling test with sprinkles distributed using nodes in Blender.',
               ],
               details: [
-                'Detail of a donut with pink icing and sprinkles.',
+                'Detail of a donut with mint green icing and colorful sprinkles.',
                 'Detail of a 3D donut texture and icing.',
-                'Detail of a donut with colorful topping.',
+                'Close-up of colorful modeled sprinkles on a pink surface in Blender.',
                 'Detail of the composition’s lighting and textures.',
               ],
             },
@@ -1246,7 +1254,6 @@ export const translations = {
               },
               closingTitle: 'Sweetness without limits',
               closingDescription: 'A visual experience created to celebrate variety, color and the small moments that taste better with a donut.',
-              projectMeta: 'Academic project · 2023 · HTML, Sass/CSS and Bootstrap',
             },
           },
         },
@@ -1920,6 +1927,8 @@ export const translations = {
       intro: 'UX/UI designer and frontend developer with experience in digital products, design systems and multidisciplinary teams.',
       employmentLabel: 'Employment history',
       educationLabel: 'Education',
+      certificatesLabel: 'Courses and certificates',
+      certificateOpensInNewTab: 'Opens the certificate in a new tab.',
       skillsLabel: 'Technical skills',
       jobs: [
         {
@@ -1989,6 +1998,13 @@ export const translations = {
         school: 'Universidad Rafael Belloso Chacín',
         meta: 'Maracaibo, Zulia, Venezuela | September 2011 - May 2016',
       },
+      certificates: [
+        { id: 'web-development', title: 'Web Development', provider: 'Coderhouse' },
+        { id: 'javascript', title: 'JavaScript', provider: 'Coderhouse' },
+        { id: 'react', title: 'React', provider: 'Coderhouse' },
+        { id: 'mandarin-chinese', title: 'Mandarin Chinese, 40 hours', provider: 'Preply' },
+        { id: 'italian-b2', title: 'Italian B2 level', provider: 'Corporación Educacional Pedro Aguirre Cerda' },
+      ],
       skills: [
         { title: 'UX/UI design', items: 'Figma, Auto Layout, Design Systems, Wireframes, interactive prototypes, Responsive Design, interface design.' },
         { title: 'Frontend development', items: 'HTML, CSS, SCSS, JavaScript, React, Vue.js, Material UI (MUI), Ant Design, Git.' },

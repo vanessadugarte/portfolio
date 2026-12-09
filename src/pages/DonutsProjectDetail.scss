@@ -307,11 +307,13 @@
   transform: scale(1.045) rotate(-2deg);
 }
 
-.donuts-landing-recipes figcaption {
+.donuts-landing-recipes figcaption.project-detail-media-caption {
   margin-top: tokens.$space-3;
   color: var(--donuts-ink);
-  font-weight: 800;
-  line-height: 1.3;
+  font-family: tokens.$font-body;
+  font-size: tokens.$font-size-project-media-caption;
+  font-weight: 400;
+  line-height: 1.5;
   text-align: center;
 }
 
@@ -366,16 +368,6 @@
   line-height: 1.65;
 }
 
-.donuts-landing-meta {
-  align-self: end;
-  margin: 0;
-  padding-top: tokens.$space-4;
-  border-top: 1px solid rgb(255 255 255 / 60%);
-  font-size: 0.875rem;
-  font-weight: 800;
-  line-height: 1.5;
-}
-
 @media (min-width: tokens.$breakpoint-tablet) {
   .donuts-landing-header {
     flex-direction: row;
@@ -418,12 +410,13 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .donuts-landing-closing {
-    grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.4fr);
-  }
 }
 
 @media (min-width: tokens.$breakpoint-desktop) {
+  .donuts-landing-closing {
+    padding-block: clamp(2rem, 4vw, 3rem);
+  }
+
   .donuts-landing-story {
     padding-block: clamp(2rem, 4vw, 4rem);
   }

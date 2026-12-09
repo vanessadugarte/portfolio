@@ -68,7 +68,7 @@ function SectionIntroduction({ description, id, number, title }) {
   return (
     <header className="project-detail-section-intro">
       <h2 id={id}>
-        {number && <span aria-hidden="true">{number}</span>}
+        {number && <span className="project-detail-section-number" aria-hidden="true">{number}</span>}
         {title}
       </h2>
       <p>{description}</p>
@@ -219,7 +219,7 @@ function GalleryProjectDetail({ assets, content, navigation, neighbors, text }) 
           <div className="project-detail-frames-grid">
             {assets.frames.map((frame, index) => (
               <figure className="project-detail-frame" key={frame.id}>
-                <figcaption>{detail.frames[frame.id].name}</figcaption>
+                <figcaption className="project-detail-media-caption">{detail.frames[frame.id].name}</figcaption>
                 <img
                   src={frame.image}
                   alt={detail.frames[frame.id].alt}
@@ -382,7 +382,7 @@ function NationalitiesProjectDetail({ assets, content, navigation, neighbors, te
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption>{detail.characters[character.id].name}</figcaption>
+                <figcaption className="project-detail-media-caption">{detail.characters[character.id].name}</figcaption>
               </figure>
             ))}
           </div>
@@ -684,7 +684,7 @@ function DonutsProjectDetail({ assets, content, navigation, neighbors, text }) {
                         decoding="async"
                       />
                     </div>
-                    <figcaption>{landing.recipes[recipe.id].name}</figcaption>
+                    <figcaption className="project-detail-media-caption">{landing.recipes[recipe.id].name}</figcaption>
                   </figure>
                 </li>
               ))}
@@ -717,7 +717,6 @@ function DonutsProjectDetail({ assets, content, navigation, neighbors, text }) {
               <h2 id="donuts-contact-title" tabIndex={-1}>{landing.closingTitle}</h2>
               <p>{landing.closingDescription}</p>
             </div>
-            <p className="donuts-landing-meta">{landing.projectMeta}</p>
           </footer>
         </div>
       </div>
@@ -803,7 +802,7 @@ function GameProjectDetail({ assets, content, navigation, neighbors, text }) {
 
                     return (
                       <figure className="project-detail-game-screen" key={screen.id}>
-                        <figcaption>{screenContent.label}</figcaption>
+                        <figcaption className="project-detail-media-caption">{screenContent.label}</figcaption>
                         <img
                           src={screen.image}
                           alt={screenContent.alt}
@@ -859,7 +858,7 @@ function BiomesProjectDetail({ assets, content, navigation, neighbors, text }) {
             {assets.biomes.map((biome, index) => (
               <li key={biome.id}>
                 <figure className="project-detail-biome">
-                  <figcaption>
+                  <figcaption className="project-detail-media-caption">
                     {detail.biomes[biome.id].name}
                   </figcaption>
                   <img
@@ -930,7 +929,7 @@ function CandlesProjectDetail({ assets, content, navigation, neighbors, text }) 
           <div className="project-detail-candles-collection">
             {assets.illustrations.map((illustration) => (
               <figure key={illustration.id}>
-                <figcaption>{detail.collection.items[illustration.id].name}</figcaption>
+                <figcaption className="project-detail-media-caption">{detail.collection.items[illustration.id].name}</figcaption>
                 <div className="project-detail-candles-illustration">
                   <img
                     src={illustration.image}
@@ -964,7 +963,7 @@ function CandlesProjectDetail({ assets, content, navigation, neighbors, text }) 
                   loading="lazy"
                   decoding="async"
                 />
-                <figcaption>{detail.applications.items[application.id].name}</figcaption>
+                <figcaption className="project-detail-media-caption">{detail.applications.items[application.id].name}</figcaption>
               </figure>
             ))}
           </div>
@@ -990,7 +989,7 @@ function CandlesProjectDetail({ assets, content, navigation, neighbors, text }) 
                   <source src={video.src} type="video/mp4" />
                   {detail.process.videoFallback}
                 </video>
-                <figcaption>{detail.process.videos[video.id].name}</figcaption>
+                <figcaption className="project-detail-media-caption">{detail.process.videos[video.id].name}</figcaption>
               </figure>
             ))}
           </div>
