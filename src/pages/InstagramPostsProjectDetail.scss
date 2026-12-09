@@ -27,7 +27,6 @@
 
 .instagram-brand-number {
   color: tokens.$color-text-muted;
-  font-variant-numeric: tabular-nums;
 }
 
 .instagram-brand-heading h2 {
@@ -82,7 +81,7 @@
   display: block;
   margin-bottom: tokens.$space-1;
   color: tokens.$color-text;
-  font-weight: 600;
+  font-weight: 400;
 }
 
 @media (min-width: tokens.$breakpoint-tablet) {

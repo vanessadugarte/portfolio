@@ -12,11 +12,14 @@ Al abrir `#/proyectos/donas-3d`, la persona encuentra una portada, ficha técnic
 
 - La ruta muestra el año 2024, Blender y las disciplinas de modelado, iluminación, textura y renderizado.
 - En la ficha técnica, cada dato muestra su icono y valor dentro de una etiqueta compacta; el nombre localizado queda asociado al valor para tecnologías de asistencia.
-- La portada, cuatro imágenes de proceso, dos vistas ampliadas de modelado y cuatro detalles se cargan desde `src/assets/images/projects/3d/3d-donuts`.
+- La portada, cuatro imágenes de proceso, dos vistas ampliadas del proceso y cuatro detalles se cargan desde `src/assets/images/projects/3d/3d-donuts`.
+- El paso 02 comienza con una prueba de materiales e iluminación de chispas y termina con una captura de modelado mediante nodos; entre ambas se presentan los otros estudios y la malla de una dona. Cada imagen se muestra una sola vez. El tercer detalle muestra un acercamiento de las chispas.
 - La paleta con los seis colores proporcionados se muestra antes del paso 02.
 - En tablet y escritorio, la ilustración final de la portada ocupa todo el ancho disponible dentro del contenedor, respetando sus márgenes laterales; en móvil conserva el ancho contenido y responsive.
+- La imagen principal de la portada tiene esquinas redondeadas de 16 px en todos los tamaños de pantalla.
 - Las galerías se presentan como pasos 02 y 03, sin un paso ni una columna de inspiración.
-- En el paso 02, `modelado-1` y `modelado-2` se muestran debajo de las cuatro imágenes de proceso: en tablet abarcan las dos columnas y en escritorio cada una abarca dos imágenes de la fila superior.
+- En el paso 02, las dos vistas ampliadas se muestran debajo de las cuatro imágenes de proceso: en tablet abarcan las dos columnas y en escritorio cada una abarca dos imágenes de la fila superior.
+- La última vista ampliada del paso 02 usa la captura panorámica de modelado de 1508 × 713 px para mostrar la escena completa, sin recortes ni imágenes repetidas.
 - Los sprinkles de fondo usan los colores de la paleta, tienen una presencia visible, tamaño bajo y se organizan en pequeños grupos compactos; permanecen decorativos y no reciben foco ni eventos de puntero.
 - El título «Donas» se muestra sin sprinkles superpuestos a sus letras.
 - La información, los títulos de imagen y metadatos se localizan en español e inglés.

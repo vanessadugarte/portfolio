@@ -740,8 +740,17 @@ test('every language exposes the complete experience landing content', () => {
   for (const text of Object.values(translations)) {
     assert.equal(text.experience.jobs.length, 6)
     assert.equal(text.experience.skills.length, 6)
+    assert.equal(text.experience.certificates.length, 5)
     assert.ok(text.experience.education.degree)
     assert.ok(text.experience.education.school)
+    assert.ok(text.experience.certificatesLabel)
+    assert.ok(text.experience.certificateOpensInNewTab)
+
+    for (const certificate of text.experience.certificates) {
+      assert.ok(certificate.id)
+      assert.ok(certificate.title)
+      assert.ok(certificate.provider)
+    }
 
     for (const job of text.experience.jobs) {
       assert.ok(job.meta)

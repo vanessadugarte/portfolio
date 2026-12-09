@@ -25,7 +25,7 @@ export default function InstagramPostsProjectDetail({ assets, content, navigatio
             return (
               <section className="instagram-brand" key={brand.id} aria-labelledby={`${brand.id}-title`}>
                 <header className="instagram-brand-heading">
-                  <span className="instagram-brand-number" aria-hidden="true">{String(brandIndex + 1).padStart(2, '0')}</span>
+                  <span className="instagram-brand-number project-detail-section-number" aria-hidden="true">{String(brandIndex + 1).padStart(2, '0')}</span>
                   <div>
                     <h2 id={`${brand.id}-title`}>{copy.title}</h2>
                     <p>{copy.description}</p>
@@ -52,7 +52,7 @@ export default function InstagramPostsProjectDetail({ assets, content, navigatio
                             >
                               <source src={post.video} type="video/mp4" />
                             </video>
-                            <figcaption id={descriptionId}>
+                            <figcaption className="project-detail-media-caption" id={descriptionId}>
                               <span>{detail.animationLabel} · {postCopy.title}</span>
                               {postCopy.alt}
                             </figcaption>

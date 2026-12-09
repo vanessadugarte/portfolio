@@ -48,9 +48,10 @@
   display: block;
   color: tokens.$color-hero;
   font-family: tokens.$font-body;
-  font-size: clamp(1.5rem, 4vw, 2rem);
-  font-weight: 700;
-  letter-spacing: -0.035em;
+  font-size: tokens.$font-size-project-media-caption;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: 1.5;
   text-decoration: none;
 }
 
