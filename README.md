@@ -7,13 +7,13 @@ Aplicación web personal para presentar el trabajo, la experiencia y el currícu
 La aplicación incluye:
 
 - una página de inicio con hero visual, accesos a categorías, trabajos seleccionados y un resumen de experiencia;
-- una página de experiencia con trayectoria, educación y habilidades;
-- un índice provisional de proyectos;
-- landings provisionales para Ilustración, Front-end + UX/UI, 3D, Diseño gráfico y Animaciones;
+- una página de experiencia con trayectoria agrupada por empresa, educación, habilidades y CV descargable en español e inglés;
+- un índice de proyectos publicados y fichas de detalle;
+- landings con proyectos reales para Ilustración, Front-end + UX/UI, 3D, Diseño gráfico y Animaciones;
 - interfaz en español e inglés, con español como idioma inicial y persistencia de la preferencia en el navegador;
 - una página de error para rutas no reconocidas.
 
-Las tarjetas de trabajos seleccionados, el índice general y las categorías todavía no contienen casos de estudio. Sus destinos y mensajes actuales son deliberadamente provisionales. El detalle auditable de este alcance está en [Estado y alcance vigente](docs/alcance-vigente.md).
+Las tarjetas de trabajos seleccionados enlazan a sus fichas. Las cinco categorías tienen proyectos publicados; «Próximamente» solo es el estado de reserva para una categoría sin proyectos. El detalle del alcance actual está en [Estado y alcance vigente](docs/alcance-vigente.md).
 
 ## Requisitos
 

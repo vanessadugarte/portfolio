@@ -1,30 +1,32 @@
 # Estado y alcance vigente
 
-> Documentación retrospectiva auditada el 17 de septiembre de 2026. Este documento describe el comportamiento que ya estaba implementado en esa fecha; no pretende presentarlo como una especificación escrita antes del desarrollo.
+> Documento creado como fotografía retrospectiva el 17 de septiembre de 2026 y actualizado el 8 de diciembre de 2026 según el código de `develop`. Describe el estado implementado; no sustituye las especificaciones de los cambios posteriores.
 
 ## Propósito
 
-Registrar el alcance observable del portafolio y distinguir las decisiones provisionales aceptadas de las funcionalidades pendientes. Para cambios futuros, la especificación del issue correspondiente es la fuente de verdad y debe actualizarse cuando cambie el alcance acordado.
+Registrar el alcance observable del portafolio y distinguir las funcionalidades publicadas de los estados de reserva y las mejoras pendientes. Para cambios futuros, la especificación del issue o documento correspondiente es la fuente de verdad y debe actualizarse cuando cambie el alcance acordado.
 
 ## Alcance implementado
 
 ### Inicio
 
 - Hero con el nombre de Vanessa Dugarte, figuras abstractas y accesos a cinco categorías.
-- Cuadrícula de cuatro trabajos seleccionados con contenido y visuales provisionales.
-- Resumen de los dos empleos más recientes y acceso a la experiencia completa.
+- Cuadrícula de cuatro trabajos seleccionados (Donas, Jardín web, Medusas y Diseño para Instagram) con enlaces a sus fichas de proyecto.
+- Resumen de los dos cargos más recientes y acceso a la experiencia completa.
 - Navegación principal a Inicio, categorías, índice de proyectos y Experiencia.
 
 ### Proyectos
 
-- Índice `/proyectos` con título e introducción provisionales.
-- Landings independientes para Ilustración, Front-end + UX/UI, 3D, Diseño gráfico y Animaciones.
-- Cada landing de categoría identifica la categoría y muestra el estado «Próximamente»; todavía no contiene proyectos.
+- Índice `/proyectos` que reúne los proyectos publicados del catálogo.
+- Landings independientes con proyectos reales para Ilustración (11), Front-end + UX/UI (4), 3D (2), Diseño gráfico (1) y Animaciones (1).
+- Fichas de detalle para los proyectos publicados, con contenido localizado y navegación entre proyectos. Algunos proyectos incluyen páginas internas o series específicas.
+- El mensaje «Próximamente» permanece como estado de reserva para una categoría sin proyectos publicados; ninguna de las cinco categorías actuales está vacía.
 
 ### Experiencia
 
-- Trayectoria profesional con cargos, empresas, fechas y responsabilidades.
-- Educación y habilidades técnicas.
+- Trayectoria profesional agrupada en cinco empresas: seis cargos con fechas y responsabilidades; Tottus reúne sus dos cargos en un solo bloque.
+- Educación, certificados enlazados y habilidades técnicas.
+- CV descargable en PDF en español e inglés desde la página de Experiencia.
 - Vista resumida en Inicio y vista completa en `/experiencia`.
 
 ### Idiomas y navegación
@@ -37,17 +39,15 @@ Registrar el alcance observable del portafolio y distinguir las decisiones provi
 ## Flujos observables
 
 1. Una persona llega a Inicio, explora el hero y puede abrir una categoría desde una figura o desde el menú Proyectos.
-2. Desde Proyectos puede abrir el índice general o cualquiera de las cinco landings provisionales.
-3. Desde Inicio o la navegación puede consultar la experiencia completa.
+2. Desde el índice general o cualquiera de las cinco categorías puede abrir una ficha de proyecto; las cuatro tarjetas seleccionadas de Inicio también conducen a sus fichas.
+3. Desde Inicio o la navegación puede consultar la experiencia completa y abrir los certificados disponibles.
 4. Puede alternar entre español e inglés y conservar su preferencia en visitas posteriores desde el mismo navegador.
 5. Ante una dirección no reconocida recibe una página 404 con acceso de regreso a Inicio.
 
-## Decisiones provisionales aceptadas
+## Estados de reserva y mejoras pendientes
 
-- Los enlaces «Ver proyecto» de las cuatro tarjetas seleccionadas conducen temporalmente a Experiencia.
-- «Todos los proyectos» es una página introductoria sin catálogo.
-- Las cinco landings de categoría pueden permanecer vacías y mostrar «Próximamente».
-- Estas decisiones describen el estado aceptado, pero no definen los destinos ni el contenido de futuros casos de estudio.
+- El catálogo conserva Snapchat Frames con `published: false`; no aparece en los listados ni se abre desde su slug mientras siga sin publicarse.
+- «Próximamente» se muestra solo si una categoría no tiene proyectos publicados.
 
 ## Requisitos no funcionales vigentes
 
@@ -61,9 +61,6 @@ Las reglas normativas completas permanecen en [`agents.md`](../agents.md); el fl
 
 ## Exclusiones del alcance registrado
 
-- Casos de estudio o páginas de detalle para trabajos seleccionados.
-- Catálogo completo en «Todos los proyectos».
-- Contenido de proyectos en las landings de categoría.
 - Backend, CMS, autenticación, formularios o analítica.
 - Reescritura del historial para simular que esta documentación existía antes de la implementación.
 
