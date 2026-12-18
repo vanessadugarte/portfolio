@@ -3,6 +3,7 @@ $font-display: Georgia, 'Times New Roman', serif;
 $font-heading: 'Google Sans', 'Google Sans Text', Arial, sans-serif;
 $font-project-detail-title: 'Cooper Black', 'Arial Rounded MT Bold', 'Trebuchet MS', sans-serif;
 $font-size-body: 1rem;
+$font-size-experience-intro: clamp(1rem, 1.5vw, 1.25rem);
 $font-size-project-media-caption: $font-size-body;
 $font-size-project-section-number: clamp(1.5rem, 5vw, 2rem);
 $font-size-project-section-number-desktop: 1.75rem;
