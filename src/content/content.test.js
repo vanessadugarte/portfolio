@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import test from 'node:test'
 import { heroCategoryFigures } from './heroFigures.js'
+import { groupExperienceJobs } from './experience.js'
 import { projectCategories } from './projectCategories.js'
 import { getProjectDetails } from './projectDetails.js'
 import { getProjectBySlug, getProjectNeighbors, getProjectsByCategory, getProjectsInMenuOrder, getSelectedProjects, localizeProjects, projects, validateProjectCatalog } from './projects.js'
@@ -739,6 +740,12 @@ test('every language exposes two complete experience preview jobs', () => {
 test('every language exposes the complete experience landing content', () => {
   for (const text of Object.values(translations)) {
     assert.equal(text.experience.jobs.length, 6)
+    const companies = groupExperienceJobs(text.experience.jobs)
+    assert.equal(companies.length, 5)
+    assert.deepEqual(companies.map(({ roles }) => roles.length), [1, 1, 2, 1, 1])
+    assert.equal(companies[2].company, 'Hipermercados Tottus S.A')
+    assert.deepEqual(companies[2].roles.map(({ role }) => role), text.experience.jobs.slice(2, 4).map(({ role }) => role))
+    assert.ok(text.experience.downloadCv)
     assert.equal(text.experience.skills.length, 6)
     assert.equal(text.experience.certificates.length, 5)
     assert.ok(text.experience.education.degree)
